@@ -1,5 +1,5 @@
 # Running
-Both web pages can be viewed by opening either the [index.html](https://github.com/tanyaanisimova/490-web-mobile/blob/master/ICP%201/source/index.html) (HTML task) or [google.html](https://github.com/tanyaanisimova/490-web-mobile/blob/master/ICP%201/source/google.html) (CSS task) in your web browser. 
+Both web pages can be viewed by opening [index.html](https://github.com/tanyaanisimova/490-web-mobile/blob/master/ICP%201/source/index.html) (HTML task) and [google.html](https://github.com/tanyaanisimova/490-web-mobile/blob/master/ICP%201/source/google.html) (CSS task) in your web browser. 
 
 # HTML Task
 
