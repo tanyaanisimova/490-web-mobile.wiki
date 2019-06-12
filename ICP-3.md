@@ -1,0 +1,1 @@
+<kbd><img alt="Image with border" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/ICP%202/documentation/rwd-large.png" /></kbd>
