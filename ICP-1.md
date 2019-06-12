@@ -1,10 +1,6 @@
 # Running
 Both web pages can be viewed by opening [index.html](https://github.com/tanyaanisimova/490-web-mobile/blob/master/ICP%201/source/index.html) (HTML task) and [google.html](https://github.com/tanyaanisimova/490-web-mobile/blob/master/ICP%201/source/google.html) (CSS task) in your web browser. 
 
-# Group Members
-Mathew Jones: https://github.com/MRJones88/Comp-Sci490
-Jordan Carlo Tiu: 
-
 # HTML Task
 
 ## Ordered Lists
