@@ -51,6 +51,7 @@
 * A message is displayed when there is nothing available in the list. 
 <kbd><img alt="MOOC Navigation" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-empty.png"/></kbd>
 
+* Pre-requisites are shown in green if they are completed and red if not completed. You can not enroll if any of the pre-requisites are not completed. Clicking on the pre-requisite opens up the page for that course. 
 <kbd><img alt="MOOC" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-enroll.png"/></kbd>
 <kbd><img alt="MOOC" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-prereq.png"/></kbd>
 
