@@ -44,8 +44,7 @@
 
 * All clickable elements have hover events that help cue the user to click on it. The list items change color, underline and the mouse changes to to a pointer. Also in the navigation divs, the options underline and the mouse changes. 
 * There are two types of navigation in this site: tabs and breadcrumbs. The tabs show the orders/profile page and the courses page allows users to look through and select courses. The breadcrumbs help track the users progression through the hierarchy and allow the user to go back by clicking on each section. 
-* Tried to get routing to work with angualrJS but we were not able to get it working in a timely manner,
-so decided to just make it a single page with divs that hide. 
+* Tried to get routing to work with angualrJS but we were not able to get it working in a timely manner, so decided to just make it a single page with divs that hide. 
 <kbd><img alt="MOOC Navigation" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-nav.png"/></kbd>
 <kbd><img alt="MOOC" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-orders.png"/></kbd>
 
