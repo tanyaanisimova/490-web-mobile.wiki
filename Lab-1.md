@@ -35,3 +35,26 @@
 * https://github.com/SamirHodzic/ngx-snake
 
 # Online Course Enrollment Website
+* We made an online course enrollment website. The hierarchy we chose has subjects -> focus areas -> courses. Courses can be linked to other courses as pre-requisites. You are not allowed to enroll in a course where you have not completed all of the pre-requisites. Our data is stored in a mySQL database. We have auto incrementing integers as primary keys that are used to link records through foreign keys to the integers. Enrollment status is an enum that can be either: none, enrolled or completed. Assume there would be something attached to the website that would allow access to the courses and would update the database when the user completed a course. Also, this design does not support multiple users, so there would need to be changes to the database schema to allow support for multiple users. 
+<kbd><img alt="MOOC Schema" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-db.png"/></kbd>
+
+* Adjusts to the size of your screen
+<kbd><img alt="MOOC Small" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-small.png"/></kbd>
+<kbd><img alt="MOOC Large" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-large.png"/></kbd>
+
+* All clickable elements have hover events that help cue the user to click on it. The list items change color, underline and the mouse changes to to a pointer. Also in the navigation divs, the options underline and the mouse changes. 
+* There are two types of navigation in this site: tabs and breadcrumbs. The tabs show the orders/profile page and the courses page allows users to look through and select courses. The breadcrumbs help track the users progression through the hierarchy and allow the user to go back by clicking on each section. 
+* Tried to get routing to work with angualrJS but we were not able to get it working in a timely manner,
+so decided to just make it a single page with divs that hide. 
+<kbd><img alt="MOOC Navigation" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-nav.png"/></kbd>
+<kbd><img alt="MOOC" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-orders.png"/></kbd>
+
+* A message is displayed when there is nothing available in the list. 
+<kbd><img alt="MOOC Navigation" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-empty.png"/></kbd>
+
+<kbd><img alt="MOOC" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-enroll.png"/></kbd>
+<kbd><img alt="MOOC" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%201/documentation/mooc-prereq.png"/></kbd>
+
+## Resources
+* https://stackoverflow.com/questions/17838858/adding-ng-click-event-with-jquery
+
