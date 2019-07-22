@@ -3,6 +3,9 @@
 
 <kbd><img alt="Account" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%202/documentation/auth-login-screen.png"/></kbd>
 
+* When logging a user in, first the inputs are checked, then database is queried to make sure the email address isn't already in use. Finally, it creates a user in the database and stores the information to the session. 
+<kbd><img alt="Account" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%202/documentation/login.png"/></kbd>
+
 <kbd><img alt="Account" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%202/documentation/auth-registration-screen.png"/></kbd>
 
 * The user information is stored in a MySQL database. 
@@ -26,14 +29,17 @@
 # Android Login Application
 * Created an android application that registers, logs in and logs out users. The user information is stored in a MySQLLite database on the phone. 
 
-<kbd><img alt="Account" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%202/documentation/login.png"/></kbd>
-
-<kbd><img alt="Account" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%202/documentation/upload-pic.png"/></kbd>
-
+* The log in screen gives feedback such as "Invalid credentials".
 <kbd><img alt="Account" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%202/documentation/login-error.png"/></kbd>
 
-<kbd><img alt="Account" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%202/documentation/main.png"/></kbd>
+* If a user does not have an account they can register. 
+<kbd><img alt="Account" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%202/documentation/registration-screen.png"/></kbd>
 
+* The registration screen has guidelines to help the user register. 
 <kbd><img alt="Account" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%202/documentation/registration-errors.png"/></kbd>
 
-<kbd><img alt="Account" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%202/documentation/registration-screen.png"/></kbd>
+* Users can upload a picture.
+<kbd><img alt="Account" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%202/documentation/upload-pic.png"/></kbd>
+
+* Once logged in, the user can see their user details and profile picture. 
+<kbd><img alt="Account" src="https://github.com/tanyaanisimova/490-web-mobile/blob/master/Lab%202/documentation/main.png"/></kbd>
